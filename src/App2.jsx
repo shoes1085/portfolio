@@ -71,6 +71,16 @@ import wichita4 from './assets/wichita4.png';
 import city1 from "./assets/city1.png";
 import city2 from "./assets/city2.png";
 
+import borovoi1 from "./assets/borovoi1.webp";
+import borovoi2 from "./assets/borovoi2.webp";
+import borovoi3 from "./assets/borovoi3.webp";
+import borovoi4 from "./assets/borovoi4.webp";
+import borovoi5 from "./assets/borovoi5.webp";
+
+import canals1 from "./assets/canals1.webp";
+import canals2 from "./assets/canals2.webp";
+import canals3 from "./assets/canals3.webp";
+import canals4 from "./assets/canals4.webp";
 
 import Lightbox from "yet-another-react-lightbox";
 import Thumbnails from "yet-another-react-lightbox/plugins/thumbnails";
@@ -84,6 +94,8 @@ import Gallery from './Gallery';
 
 import data from './data_real.json';
 import WorksItem from './components/WorksItem';
+import GalleryIcon from './components/GalleryIcon';
+import ExternalLinkIcon from './components/ExternalLinkIcon';
 
 export default function App2() {
     const [open, setOpen] = useState();
@@ -93,6 +105,21 @@ export default function App2() {
         { src: gaze2 },
         { src: gaze3 },
         { src: gaze4 },
+    ]
+
+    const canals_slides = [
+        { src: canals1 },
+        { src: canals2 },
+        { src: canals3 },
+        { src: canals4 },
+    ]
+
+    const borovoi_slides = [
+        { src: borovoi1 },
+        { src: borovoi2 },
+        { src: borovoi3 },
+        { src: borovoi4 },
+        { src: borovoi5 }
     ]
 
     const bio_slides = [
@@ -312,24 +339,24 @@ export default function App2() {
                             </div>
                         </div>
                         <div className="intro-paragraph">
-                            I'm a computer science graduate with a passion for blending creativity with technology.
+                            Web developer working across e-commerce, creative media, and interactive projects.
                         </div>
                     </div>
 
-                    <div className="navigation-container">                        
-                        <a className="navigation-link_container" href="#graphic-design">
-                            <div className={`navigation-item ${activeSection === "graphic-design" ? "active" : ""}`}>
-                                Graphic Design
-                            </div>
-                        </a>
+                    <div className="navigation-container">    
                         <a className="navigation-link_container" href="#shopify-storefronts">
                             <div className={`navigation-item ${activeSection === "shopify-storefronts" ? "active" : ""}`}>
                                 Shopify Storefronts
                             </div>
-                        </a>
+                        </a>     
                         <a className="navigation-link_container" href="#landing-pages">
                             <div className={`navigation-item ${activeSection === "landing-pages" ? "active" : ""}`}>
                                 Landing Pages
+                            </div>
+                        </a>               
+                        <a className="navigation-link_container" href="#graphic-design">
+                            <div className={`navigation-item ${activeSection === "graphic-design" ? "active" : ""}`}>
+                                Graphic Design
                             </div>
                         </a>
                         <a className="navigation-link_container" href="#motion-graphics">
@@ -347,11 +374,11 @@ export default function App2() {
                                 Level Design
                             </div>
                         </a>
-                        <a className="navigation-link_container" href="#games">
+                        {/* <a className="navigation-link_container" href="#games">
                             <div className={`navigation-item ${activeSection === "games" ? "active" : ""}`}>
                                 Games
                             </div>
-                        </a>
+                        </a> */}
                     </div>
 
                     <div className="contact-container">
@@ -363,15 +390,6 @@ export default function App2() {
 
                 
                 <div className='works-container'>
-                    <section id="graphic-design" className="works-section">
-                        <div className="section-title">Graphic Design</div>
-                        <div className="works-list">
-                            {data.filter(item => item.category === "graphic_design").map((item, index) => (
-                                <WorksItem key={index} openGalleryHandler={openGalleryHandler} currentItem={currentItem} setCurrentItem={setCurrentItem} workItem={item} />
-                            ))}
-                        </div>
-                    </section>
-
                     <section id="shopify-storefronts" className="works-section">
                         <div className="section-title">Shopify Storefronts</div>
                         <div className="works-list">
@@ -385,6 +403,15 @@ export default function App2() {
                         <div className="section-title">Landing Pages</div>
                         <div className="works-list">
                             {data.filter(item => item.category === "landing_pages").map((item, index) => (
+                                <WorksItem key={index} openGalleryHandler={openGalleryHandler} currentItem={currentItem} setCurrentItem={setCurrentItem} workItem={item} />
+                            ))}
+                        </div>
+                    </section>
+
+                    <section id="graphic-design" className="works-section">
+                        <div className="section-title">Graphic Design</div>
+                        <div className="works-list">
+                            {data.filter(item => item.category === "graphic_design").map((item, index) => (
                                 <WorksItem key={index} openGalleryHandler={openGalleryHandler} currentItem={currentItem} setCurrentItem={setCurrentItem} workItem={item} />
                             ))}
                         </div>
@@ -412,127 +439,142 @@ export default function App2() {
                         <div className="section-title">Level Design</div>
                         <div className="works-list">
                             <div className="works-card">
+                                <div className="works-subtitle">August 2026</div>
+                                <div className="works-title">Inner City 17 Metro Wasteworks Channel</div>
+                                <div className="works-subtitle">Half-Life 2 map built for Map Labs' Hazardous Waste competition, centered around toxic hazards and industrial environments.</div>
+                                <div onClick={() => { setOpen(true); setCurrentslides(canals_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3781376143&tscn=1794045995"><div className="works-cta">Download on Steam <ExternalLinkIcon /></div></a>
+                            </div>
+                            <div className="works-card">
+                                <div className="works-subtitle">October 2025</div>
+                                <div className="works-title">As the Smoke Clears and the Last Machinery Falls Silent</div>
+                                <div className="works-subtitle">Half-Life 2 horror map made for Map Labs #20, built around five connected rooms with different horror themes and enemies.</div>
+                                <div onClick={() => { setOpen(true); setCurrentslides(borovoi_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.moddb.com/mods/map-labs/downloads/map-labs-20-halloween-horror-7-the-grid-2"><div className="works-cta white-cta">Download on ModDB <ExternalLinkIcon /></div></a>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/halloween-horror-7-the-grid-2-map-labs-20/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
+                            </div>
+                            <div className="works-card">
                                 <div className="works-subtitle">August 2024</div>
                                 <div className="works-title">The Omnipresent Gaze of the Transhuman Arm of the Combine Overwatch</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. The competition was about creating maps only localized within three rooms.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(gaze_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.moddb.com/mods/map-labs/downloads/three-rooms"><div className="works-cta">Download on ModDB <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(gaze_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.moddb.com/mods/map-labs/downloads/three-rooms"><div className="works-cta">Download on ModDB <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">June 2023</div>
                                 <div className="works-title">Vendetta</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. Featuring a gameplay addition where the player can pickup any prop in the world and use it as a weapon.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(vendetta_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/operation-forcc-map-labs-test-tube-19"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(vendetta_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/operation-forcc-map-labs-test-tube-19"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">April 2022</div>
                                 <div className="works-title">Unrest Procedure</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. The competition was about the four pillars of Half-Life - Run, Think, Shoot, Live.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(unrest_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.moddb.com/mods/lambdabuilds/downloads/lambdabuilds-info-comp-start"><div className="works-cta">Download on ModDB <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(unrest_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.moddb.com/mods/lambdabuilds/downloads/lambdabuilds-info-comp-start"><div className="works-cta">Download on ModDB <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">February 2022</div>
                                 <div className="works-title">Ravenholm Reconaissance Squad</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. The competition was about repurposing multiplayer maps as a base for entrants' own levels. Also ported to Garry's Mod.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(ravenholm_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href='https://steamcommunity.com/sharedfiles/filedetails/?id=2827824052'><div className="works-cta white-cta">Download on Steam<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/the-layout-map-labs-17/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(ravenholm_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href='https://steamcommunity.com/sharedfiles/filedetails/?id=2827824052'><div className="works-cta white-cta">Download on Steam<ExternalLinkIcon /></div></a>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/the-layout-map-labs-17/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">November 2021</div>
                                 <div className="works-title">Cyber Trauma</div>
                                 <div className="works-subtitle">My second map for TWHL Tower: Source. Utilizing textures by <a className="link" target='_blank' href='https://www.philipk.net'>Philip Klevestav</a>.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(cyber_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/twhl-tower-source/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(cyber_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/twhl-tower-source/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">July 2021</div>
                                 <div className="works-title">Caution: Biological Hazard</div>
                                 <div className="works-subtitle">My first map TWHL Tower: Source. Heavily inspired by the original <b>Resident Evil</b> games on PS1.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(bio_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/twhl-tower-source/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(bio_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/twhl-tower-source/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">April 2021</div>
                                 <div className="works-title">レーベンホルムには行きたい...</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. In this map, set in zombie infested Ravenholm, you are equipped with a custom weapon named "Sawblade Launcher".</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(melos_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/a-place-in-the-west-the-wrap-up-two-map-labs-test-tubes-14-15/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(melos_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/a-place-in-the-west-the-wrap-up-two-map-labs-test-tubes-14-15/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">October 2021</div>
                                 <div className="works-title">The Summoner</div>
                                 <div className="works-subtitle">Part of a Half-Life 2 level design competition. This competition asked entrants to complete their old unfinished maps. Also ported to Garry's Mod.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(summoner_slides) }} className="works-cta white-cta">View screenshots <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href='https://steamcommunity.com/sharedfiles/filedetails/?id=2829138126'><div className="works-cta white-cta">Download on Steam<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/a-place-in-the-west-the-wrap-up-two-map-labs-test-tubes-14-15/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(summoner_slides) }} className="works-cta white-cta">View screenshots <GalleryIcon /></div>
+                                <a target="_blank" href='https://steamcommunity.com/sharedfiles/filedetails/?id=2829138126'><div className="works-cta white-cta">Download on Steam<ExternalLinkIcon /></div></a>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/a-place-in-the-west-the-wrap-up-two-map-labs-test-tubes-14-15/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">March 2021</div>
                                 <div className="works-title">Operation C.R.O.S.S.F.I.R.E.</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. This is my second map inspired by <b>Hotline Miami</b>. Features dropping / swapping weapons, punishing difficulty, <i><span style={{ color: "#0DF2FF" }}>A</span><span style={{ color: "#2CD4FF" }}>E</span><span style={{ color: "#48B7FF" }}>S</span><span style={{ color: "#649BFF" }}>T</span><span style={{ color: "#827EFF" }}>H</span><span style={{ color: "#A05FFF" }}>E</span><span style={{ color: "#B946FF" }}>T</span><span style={{ color: "#D52AFF" }}>I</span><span style={{ color: "#F30DFF" }}>C</span></i> lightng, character select, and more.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(crossfire_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/crossfire-map-labs-test-tube-12/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(crossfire_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/crossfire-map-labs-test-tube-12/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">October 2020</div>
                                 <div className="works-title">The Psychopomp and the Incessant Hounding of the Eternal Nocturne Sky</div>
                                 <div className="works-subtitle">Entry for a 48-Hour Half-Life 2 level design competition. For a halloween themed map, I decided to flip things around and let you play as the ghost. Also the map is in second-person-perspective.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(psychopomp_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/halloween-horror-3-bone-room/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(psychopomp_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/halloween-horror-3-bone-room/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">July 2020</div>
                                 <div className="works-title">I Look Upon the Hardworking Laborer</div>
                                 <div className="works-subtitle">Entry for a 48-Hour Half-Life 2 level design competition. The competition was about making maps inspired by or about a particular song or music. The song I chose is <b>Wichita Lineman </b> by <b>Glen Campbell</b>.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(wichita_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/tune-map-labs-atom-4/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(wichita_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/tune-map-labs-atom-4/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">July 2020</div>
                                 <div className="works-title">Citadel Core Meltdown Evacuation Protocol</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. Heavily inspired by <b>Papers Please</b>. In this map, you play as a stalker tasked with selecting who are permitted to leave the dying citadel.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(papers_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/fusionville-2-map-labs-10/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(papers_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/fusionville-2-map-labs-10/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">June 2020</div>
                                 <div className="works-title">Combine Overwatch Dispatch City Seventeen</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. My first level inspired by <b>Hotline Miami</b>. In this map you play as a special branch of police known as the Adjudicators. Also features <span style={{ color: "#0DF2FF" }}>A</span><span style={{ color: "#2CD4FF" }}>E</span><span style={{ color: "#48B7FF" }}>S</span><span style={{ color: "#649BFF" }}>T</span><span style={{ color: "#827EFF" }}>H</span><span style={{ color: "#A05FFF" }}>E</span><span style={{ color: "#B946FF" }}>T</span><span style={{ color: "#D52AFF" }}>I</span><span style={{ color: "#F30DFF" }}>C</span> lighting.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(c17_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/back-on-track/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(c17_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/back-on-track/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">May 2020</div>
                                 <div className="works-title">G-Cans Project</div>
                                 <div className="works-subtitle">Entry for a Half-Life 2 level design competition. Features an area inspired by the <a className='link' target='_blank' href='https://en.wikipedia.org/wiki/Metropolitan_Area_Outer_Underground_Discharge_Channel'><b>Metropolitan Area Outer Underground Discharge Channel</b></a>.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(gcans_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/eye-candy/"><div className="works-cta">Download on RTSL <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(gcans_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://www.runthinkshootlive.com/posts/eye-candy/"><div className="works-cta">Download on RTSL <ExternalLinkIcon /></div></a>
                             </div>
                             <div className="works-card">
                                 <div className="works-subtitle">April 2020</div>
                                 <div className="works-title">city pipey fixy</div>
                                 <div className="works-subtitle">My very first public release of a Half-Life 2 map.</div>
-                                <div onClick={() => { setOpen(true); setCurrentslides(city_slides) }} className="works-cta white-cta">View screenshots<svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed"><path d="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720v480-480Z" /></svg></div>
-                                <a target="_blank" href="https://gamebanana.com/mods/57313"><div className="works-cta">Download on GameBanana <svg xmlns="http://www.w3.org/2000/svg" height="16px" viewBox="0 -960 960 960" width="24px"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h560v-280h80v280q0 33-23.5 56.5T760-120H200Zm188-212-56-56 372-372H560v-80h280v280h-80v-144L388-332Z" /></svg></div></a>
+                                <div onClick={() => { setOpen(true); setCurrentslides(city_slides) }} className="works-cta white-cta">View screenshots<GalleryIcon /></div>
+                                <a target="_blank" href="https://gamebanana.com/mods/57313"><div className="works-cta">Download on GameBanana <ExternalLinkIcon /></div></a>
                             </div>
                         </div>
                     </section>
 
-                    <section id="games" className="works-section">
+                    {/* <section id="games" className="works-section">
                         <div className="section-title">Games</div>
                         <div className="works-list">
                             {data.filter(item => item.category === "games").map((item, index) => (
                                 <WorksItem key={index} openGalleryHandler={openGalleryHandler} currentItem={currentItem} setCurrentItem={setCurrentItem} workItem={item} />
                             ))}
                         </div>
-                    </section>
+                    </section> */}
 
                     <section className="credits-section">
                         Made with <a className="link" href="https://react.dev">React</a> &#8226; <a target='_blank' href='https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode' className='link'>CC BY-NC-SA 4.0</a>
-                        <br /><span onClick={() => openGalleryHandler()} style={{ fontSize: "14px" }}>© Christian Andrew del Rosario 2024</span>
+                        <br /><span onClick={() => openGalleryHandler()} style={{ fontSize: "14px" }}>© Christian Andrew del Rosario {new Date().getFullYear()}</span>
                     </section>
                 </div>
             </div>

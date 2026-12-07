@@ -3,6 +3,15 @@
   src: url('./assets/fonts/lucon.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url('./assets/fonts/montserrat.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
 
 * {
@@ -28,11 +37,33 @@ body {
   /* overflow: hidden; */
   /* background: rgb(0,15,15); */
   /* background-size: 100%; */
-  background-color: #000F0F;
-  background: radial-gradient(circle, rgba(7, 15, 15, 1) 10%, rgb(22, 44, 44) 300%);
+  /* background: radial-gradient(circle, rgba(7, 15, 15, 1) 10%, rgb(22, 44, 44) 300%); */
   margin: 0;
   padding: 0;
+
+  background:
+      radial-gradient(ellipse at 20% 30%, #00404033, transparent 65%),
+      radial-gradient(ellipse at 80% 70%, #00333333, transparent 65%),
+      radial-gradient(ellipse at 50% 100%, #00606033, transparent 40%),
+      #000;
+
+    background-size: 200% 200%;
+    background-attachment: fixed;
+    animation: ambient 5s ease-in-out infinite alternate;
 }
+
+@keyframes ambient {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 30% 100%;
+  }
+}
+
 
 .works-container {
   position: absolute;
@@ -82,7 +113,7 @@ body {
   max-width: 30%;
   /* width: 100%; */
   /* display: inline-block; */
-  background-color: rgb(12, 18, 18);
+  background-color: rgba(12, 18, 18,.4);
   box-shadow: 0 4px 16px rgb(0 0 0 / 20%);
   border: 1px solid rgb(42, 42, 42);
   padding: 32px 96px 32px 32px;
@@ -337,6 +368,7 @@ body {
 
 .intro-paragraph {
   padding-right: 32px;
+  max-width:500px;
   text-align: left;
   line-height: 1.6;
   color: gray

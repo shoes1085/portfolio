@@ -304,14 +304,98 @@
         ]
     },
     {
+        "title": "Bochechas",
+        "subtitle": "2025",
+        "description": "Shopify storefront implementation and development",
+        "category": "shopify_storefronts",
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/shopify/bochechas-sg-homepage.webp"
+            }
+        ],
+        "imageDescription": []
+    },
+    {
         "title": "Oatlife",
         "subtitle": "2025",
-        "description": "Storefront redesign",
+        "description": "Shopify storefront implementation and development",
         "category": "shopify_storefronts",
-        "column_count": 2,
-        "ctaLabel": [],
-        "ctaLink": [],
-        "imageList": [],
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/shopify/oatlife-my-homepage.webp"
+            }
+        ],
+        "imageDescription": []
+    },
+    {
+        "title": "Reformwelt",
+        "subtitle": "2026",
+        "description": "Shopify homepage storefront implementation and development",
+        "category": "shopify_storefronts",
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/shopify/reformwelt-ch-homepage.webp"
+            }
+        ],
+        "imageDescription": []
+    },
+    {
+        "title": "Fairmonde",
+        "subtitle": "2026",
+        "description": "Shopify homepage storefront implementation and development",
+        "category": "shopify_storefronts",
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/shopify/fairmonde-sg-homepage.webp"
+            }
+        ],
+        "imageDescription": []
+    },
+    {
+        "title": "The Honey Colony SG",
+        "subtitle": "2026",
+        "description": "Shopify storefront implementation and development",
+        "category": "shopify_storefronts",
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/shopify/thehoneycolony-sg-homepage.webp"
+            }
+        ],
         "imageDescription": []
     },
     {
@@ -386,7 +470,7 @@
     {
         "title": "YMCA SG",
         "subtitle": "2025",
-        "description": "Several landing pages for YMCA SG. Built using Elementor",
+        "description": "Several landing pages for YMCA SG",
         "category": "landing_pages",
         "column_count": 2,
         "ctaLabel": [
@@ -425,6 +509,44 @@
             },
             {
                 "src": "./src/assets/ymca/ymca_sustainability.webp"
+            }
+        ],
+        "imageDescription": []
+    },
+    {
+        "title": "Peivekids",
+        "subtitle": "2025",
+        "description": "Homepage and Landing pages",
+        "category": "landing_pages",
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/wordpress/peivekids-sg-homepage.webp"
+            }
+        ],
+        "imageDescription": []
+    },
+    {
+        "title": "Amazing Collective",
+        "subtitle": "2026",
+        "description": "Homepage and Landing pages",
+        "category": "landing_pages",
+        "column_count": 1,
+        "ctaLabel": [
+            "View gallery"
+        ],
+        "ctaLink": [
+            "gallery"
+        ],
+        "imageList": [
+            {
+                "src": "./src/assets/wordpress/amazing-collective-sg-homepage.webp"
             }
         ],
         "imageDescription": []
