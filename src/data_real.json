@@ -14,126 +14,126 @@
         ],
         "imageList": [
             {
-                "src": "./assets/shopsuki/shopsuki_ss12.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss12.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss22.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss22.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss6.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss6.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss9.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss9.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss14.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss14.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss26.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss26.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss20.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss20.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss1.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss1.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss3.webp",
+                "src": "./src/assets/shopsuki/shopsuki_ss3.webp",
                 "spanall": true
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss6.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss6.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss2.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss2.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss30.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss30.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss31.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss31.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss27.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss27.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss3.webp",
+                "src": "./src/assets/shopsuki/shopsuki_ss3.webp",
                 "spanall": true
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss2.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss2.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss8.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss8.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss28.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss28.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss17.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss17.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss1.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss1.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss19.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss19.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss11.webp",
+                "src": "./src/assets/shopsuki/shopsuki_ss11.webp",
                 "spanall": true
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss5.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss5.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss29.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss29.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss25.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss25.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss7.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss7.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss4.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss4.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss5.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss5.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss10.webp",
+                "src": "./src/assets/shopsuki/shopsuki_ss10.webp",
                 "spanall": true
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss13.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss13.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss7.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss7.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss21.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss21.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss23.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss23.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss24.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss24.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss32.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss32.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss40.webp",
+                "src": "./src/assets/shopsuki/shopsuki_ss40.webp",
                 "spanall": true
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss18.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss18.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss15.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss15.webp"
             },
             {
-                "src": "./assets/shopsuki/shopsuki_ss16.webp"
+                "src": "./src/assets/shopsuki/shopsuki_ss16.webp"
             }
         ],
         "imageDescription": []
@@ -152,32 +152,32 @@
         ],
         "imageList": [
             {
-                "src": "./assets/wholesale/9.png",
+                "src": "./src/assets/wholesale/9.png",
                 "spanall": true
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale8.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale8.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale1.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale1.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale2.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale2.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale3.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale3.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale4.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale4.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale5.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale5.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale6.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale6.webp"
             },
             {
-                "src": "./assets/wholesale/kcc_wholesale7.webp"
+                "src": "./src/assets/wholesale/kcc_wholesale7.webp"
             }
         ],
         "imageDescription": []
@@ -196,13 +196,13 @@
         ],
         "imageList": [
             {
-                "src": "./assets/momiji/momiji_homepage.webp"
+                "src": "./src/assets/momiji/momiji_homepage.webp"
             },            
             {
-                "src": "./assets/momiji/momiji_megamenu.webp"
+                "src": "./src/assets/momiji/momiji_megamenu.webp"
             },            
             {
-                "src": "./assets/momiji/momiji_collectionspage.webp"
+                "src": "./src/assets/momiji/momiji_collectionspage.webp"
             }
         ],
         "imageDescription": [
@@ -225,10 +225,10 @@
         ],
         "imageList": [
             {
-                "src": "./assets/savvymama/savvymama_homepage.webp"
+                "src": "./src/assets/savvymama/savvymama_homepage.webp"
             },
             {
-                "src": "./assets/savvymama/savvymama_pdp.webp"
+                "src": "./src/assets/savvymama/savvymama_pdp.webp"
             }
         ],
         "imageDescription": []
@@ -247,22 +247,22 @@
         ],
         "imageList": [
             {
-                "src": "./assets/mondaysmade/card_addtocart.png"
+                "src": "./src/assets/mondaysmade/card_addtocart.png"
             },
             {
-                "src": "./assets/mondaysmade/pdp_variantdescription.png"
+                "src": "./src/assets/mondaysmade/pdp_variantdescription.png"
             },
             {
-                "src": "./assets/mondaysmade/pdp_specificcurrencyformat.png"
+                "src": "./src/assets/mondaysmade/pdp_specificcurrencyformat.png"
             },
             {
-                "src": "./assets/mondaysmade/pdp_stoq.png"
+                "src": "./src/assets/mondaysmade/pdp_stoq.png"
             },
             {
-                "src": "./assets/mondaysmade/pdp_wishlist.png"
+                "src": "./src/assets/mondaysmade/pdp_wishlist.png"
             },
             {
-                "src": "./assets/mondaysmade/home_headericon.png"
+                "src": "./src/assets/mondaysmade/home_headericon.png"
             }
         ],
         "imageDescription": [
@@ -288,13 +288,13 @@
         ],
         "imageList": [
             {
-                "src": "./assets/oatbedient/oatbedient_accordion.png"
+                "src": "./src/assets/oatbedient/oatbedient_accordion.png"
             },
             {
-                "src": "./assets/oatbedient/oatbedient_imgbanner.png"
+                "src": "./src/assets/oatbedient/oatbedient_imgbanner.png"
             },
             {
-                "src": "./assets/landingpages/oatbedient_blog0.webp"
+                "src": "./src/assets/landingpages/oatbedient_blog0.webp"
             }
         ],
         "imageDescription": [
@@ -317,7 +317,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/shopify/bochechas-sg-homepage.webp"
+                "src": "./src/assets/shopify/bochechas-sg-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -336,7 +336,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/shopify/oatlife-my-homepage.webp"
+                "src": "./src/assets/shopify/oatlife-my-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -355,7 +355,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/shopify/reformwelt-ch-homepage.webp"
+                "src": "./src/assets/shopify/reformwelt-ch-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -374,7 +374,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/shopify/fairmonde-sg-homepage.webp"
+                "src": "./src/assets/shopify/fairmonde-sg-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -393,7 +393,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/shopify/thehoneycolony-sg-homepage.webp"
+                "src": "./src/assets/shopify/thehoneycolony-sg-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -412,13 +412,13 @@
         ],
         "imageList": [
             {
-                "src": "./assets/pages_about-us.png"
+                "src": "./src/assets/pages_about-us.png"
             },
             {
-                "src": "./assets/pages_valentines.png"
+                "src": "./src/assets/pages_valentines.png"
             },
             {
-                "src": "./assets/pages_custom-gifts.png"
+                "src": "./src/assets/pages_custom-gifts.png"
             }
         ],
         "imageDescription": []
@@ -437,13 +437,13 @@
         ],
         "imageList": [
             {
-                "src": "./assets/landingpages/postcard0.webp"
+                "src": "./src/assets/landingpages/postcard0.webp"
             },
             {
-                "src": "./assets/landingpages/postcard_membership.webp"
+                "src": "./src/assets/landingpages/postcard_membership.webp"
             },
             {
-                "src": "./assets/landingpages/postcard_stockist.webp"
+                "src": "./src/assets/landingpages/postcard_stockist.webp"
             }
         ],
         "imageDescription": []
@@ -462,7 +462,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/landingpages/fairmonde_b2b_page.webp"
+                "src": "./src/assets/landingpages/fairmonde_b2b_page.webp"
             }
         ],
         "imageDescription": []
@@ -481,34 +481,34 @@
         ],
         "imageList": [
             {
-                "src": "./assets/ymca/ymca_aboutus.webp"
+                "src": "./src/assets/ymca/ymca_aboutus.webp"
             },
             {
-                "src": "./assets/ymca/ymca_achievements.webp"
+                "src": "./src/assets/ymca/ymca_achievements.webp"
             },
             {
-                "src": "./assets/ymca/ymca_board.webp"
+                "src": "./src/assets/ymca/ymca_board.webp"
             },
             {
-                "src": "./assets/ymca/ymca_careers.webp"
+                "src": "./src/assets/ymca/ymca_careers.webp"
             },
             {
-                "src": "./assets/ymca/ymca_education-services.webp"
+                "src": "./src/assets/ymca/ymca_education-services.webp"
             },
             {
-                "src": "./assets/ymca/ymca_governance.webp"
+                "src": "./src/assets/ymca/ymca_governance.webp"
             },
             {
-                "src": "./assets/ymca/ymca_internship.webp"
+                "src": "./src/assets/ymca/ymca_internship.webp"
             },
             {
-                "src": "./assets/ymca/ymca_news.webp"
+                "src": "./src/assets/ymca/ymca_news.webp"
             },
             {
-                "src": "./assets/ymca/ymca_ourteam.webp"
+                "src": "./src/assets/ymca/ymca_ourteam.webp"
             },
             {
-                "src": "./assets/ymca/ymca_sustainability.webp"
+                "src": "./src/assets/ymca/ymca_sustainability.webp"
             }
         ],
         "imageDescription": []
@@ -527,7 +527,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/wordpress/peivekids-sg-homepage.webp"
+                "src": "./src/assets/wordpress/peivekids-sg-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -546,7 +546,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/wordpress/amazing-collective-sg-homepage.webp"
+                "src": "./src/assets/wordpress/amazing-collective-sg-homepage.webp"
             }
         ],
         "imageDescription": []
@@ -594,19 +594,19 @@
         ],
         "imageList": [
             {
-                "src": "./assets/email1.png"
+                "src": "./src/assets/email1.png"
             },
             {
-                "src": "./assets/email2.png"
+                "src": "./src/assets/email2.png"
             },
             {
-                "src": "./assets/email3.png"
+                "src": "./src/assets/email3.png"
             },
             {
-                "src": "./assets/email4.png"
+                "src": "./src/assets/email4.png"
             },
             {
-                "src": "./assets/email5.png"
+                "src": "./src/assets/email5.png"
             }
         ],
         "imageDescription": []
@@ -625,13 +625,13 @@
         ],
         "imageList": [
             {
-                "src": "./assets/nn1.png"
+                "src": "./src/assets/nn1.png"
             },
             {
-                "src": "./assets/nn2.png"
+                "src": "./src/assets/nn2.png"
             },
             {
-                "src": "./assets/nn3.png"
+                "src": "./src/assets/nn3.png"
             }
         ],
         "imageDescription": []
@@ -650,7 +650,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/games/roguelike0.png"
+                "src": "./src/assets/games/roguelike0.png"
             }
         ],
         "imageDescription": []
@@ -669,10 +669,10 @@
         ],
         "imageList": [
             {
-                "src": "./assets/games/bullethell0.png"
+                "src": "./src/assets/games/bullethell0.png"
             },
             {
-                "src": "./assets/games/bullethell1.png"
+                "src": "./src/assets/games/bullethell1.png"
             }
         ],
         "imageDescription": []
@@ -691,7 +691,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/roguelike1.png"
+                "src": "./src/assets/roguelike1.png"
             }
         ],
         "imageDescription": []
@@ -710,7 +710,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/puzzle1.png"
+                "src": "./src/assets/puzzle1.png"
             }
         ],
         "imageDescription": []
@@ -729,7 +729,7 @@
         ],
         "imageList": [
             {
-                "src": "./assets/spaceshooter1.png"
+                "src": "./src/assets/spaceshooter1.png"
             }
         ],
         "imageDescription": []
