@@ -81,17 +81,31 @@ const GalleryLink = ({ text, link, isLast, isGallery }) => {
   )
 }
 
+const portfolioImages = import.meta.glob('/src/assets/**/*.{png,jpg,jpeg,webp,svg}', {
+  eager: true,
+  query: '?url',
+  import: 'default'
+});
+
+const resolvePortfolioImage = (src) => {
+  if (src.startsWith('https://')) return src;
+
+  const imagePath = src.replace(/^\./, '');
+  return portfolioImages[imagePath] || src;
+};
+
+
 const GalleryImages = ({ image, description, spanAll }) => {
   return (
     <div className={`gallery-imagecont ${spanAll ? "gallery-imagecont--span-all" : ""}`}>
       {image.includes("https://") ? (
-        <iframe className="gallery-video" src={`${image}`}></iframe>
+        <iframe className="gallery-video" src={image}></iframe>
       ) : (
-        <img className="gallery-image" src={image} loading='lazy' />
+        <img className="gallery-image" src={resolvePortfolioImage(image)} loading="lazy" />
       )}
       <div className="gallery-description">
         {description}
       </div>
-    </div >
+    </div>
   )
 }
